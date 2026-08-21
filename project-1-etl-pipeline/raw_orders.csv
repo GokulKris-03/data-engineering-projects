@@ -1,0 +1,13 @@
+order_id,customer_id,product,quantity,unit_price,order_date,region
+1001,C001,Laptop,1,55000,2024-01-05,south
+1002,C002, Mouse ,3,500,2024-01-06,North
+1003,C001,Laptop,1,55000,2024-01-05,south
+1004,C003,Keyboard,2,1200,2024-01-08,EAST
+1005,C004,Monitor,1,8000,2024-01-10,west
+1006,C002,keyboard,1,1200,2024-01-11,North
+1007,C005,Laptop,,55000,2024-01-12,south
+1008,C001,Mouse,2,500,2024-01-13,South
+1009,C006,MONITOR,1,,2024-01-14,East
+1010,C003,Laptop,1,55000,2024-01-15,east
+1011,C007,Keyboard,3,1200,2024-01-16,north
+1012,C002,Monitor,2,8000,2024-01-17,North
