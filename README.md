@@ -4,7 +4,7 @@ Portfolio projects built as part of a structured Data Engineering interview-prep
 
 ---
 
-## Project 1: Sales / E-commerce ETL Pipeline
+## Project 1: E-commerce Sales ETL Pipeline
 **Folder:** `project-1-etl-pipeline/`
 **Tools:** Python, Pandas
 
