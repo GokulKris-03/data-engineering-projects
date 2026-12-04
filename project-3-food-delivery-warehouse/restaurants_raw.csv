@@ -1,0 +1,61 @@
+restaurant_id,restaurant_name,city,cuisine
+REST001,Tasty Feast,Pune,Chinese
+REST002,Urban Corner,Hyderabad,Fast Food
+REST003,Royal Bites,HYDERABAD,Italian
+REST004,Spice Corner,CHENNAI,North Indian
+REST005,Green Bites,Bombay,Biryani
+REST006,Green Table,HYDERABAD,Desserts
+REST007,Spice Table,HYDERABAD,Biryani
+REST008,Urban Kitchen,pune,Chinese
+REST009,Urban Corner,PUNE,North Indian
+REST010,Royal Table, Chennai ,North Indian
+REST011,Golden Feast,Chennai,North Indian
+REST012,Green Bites, Pune,Italian
+REST013,Urban Bites,DELHI,Chinese
+REST014,Urban Table,Pune,North Indian
+REST015,Royal Table,Chennai,Desserts
+REST016,Urban Diner,bengaluru,Italian
+REST017,Green Diner,New Delhi,Chinese
+REST018,Green Kitchen,CHENNAI,Italian
+REST019,Urban Feast,bengaluru,Fast Food
+REST020,Green Feast,DELHI,North Indian
+REST021,Tasty Table,Chennai,North Indian
+REST022,Urban Bites,chennai,Biryani
+REST023,Urban Corner,Mumbai,North Indian
+REST024,Golden Diner,delhi,South Indian
+REST025,Green Feast,delhi,Fast Food
+REST026,Golden Corner,Hyderabad,Italian
+REST027,Spice Diner,Pune,Italian
+REST028,Urban Table,BANGALORE,Fast Food
+REST029,Golden Feast,New Delhi,Chinese
+REST030,Tasty Kitchen,Bengaluru,South Indian
+REST031,Tasty Feast,hyderabad,North Indian
+REST032,Spice Bites,New Delhi,Fast Food
+REST033,Green Kitchen,New Delhi,Biryani
+REST034,Golden Corner,mumbai,Chinese
+REST035,Spice Table,Chennai,Fast Food
+REST036,Royal Corner,hyderabad,Desserts
+REST037,Royal Bites,Pune,South Indian
+REST038,Royal Bites,mumbai,Biryani
+REST039,Spice Bites, Pune,Italian
+REST040,Green Diner,HYDERABAD,Fast Food
+REST041,Golden Table,PUNE,Biryani
+REST042,Urban Bites, Pune,North Indian
+REST043,Tasty Feast,DELHI,Biryani
+REST044,Green Kitchen,MUMBAI,Fast Food
+REST045,Urban Diner,BANGALORE,North Indian
+REST046,Urban Corner,Bangalore,Desserts
+REST047,Green Table, Bangalore,Italian
+REST048,Green Table,Delhi,Italian
+REST049,Golden Bites,hyderabad,Fast Food
+REST050,Green Bites,Delhi,Italian
+REST051,Urban Feast,Bangalore,Fast Food
+REST052,Royal Kitchen,pune,Desserts
+REST053,Tasty Table,delhi,Chinese
+REST054,Urban Diner,Bombay,Biryani
+REST055,Golden Table,Mumbai,Biryani
+REST056,Golden Corner,Pune,Chinese
+REST057,Green Feast,BANGALORE,Chinese
+REST058,Golden Feast,mumbai,Chinese
+REST059,Green Feast,bangalore,Chinese
+REST060,Golden Feast,Bombay,South Indian

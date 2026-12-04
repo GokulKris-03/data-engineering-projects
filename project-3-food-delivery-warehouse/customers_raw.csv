@@ -1,0 +1,301 @@
+customer_id,customer_name,city,signup_date
+CUST0001,Sneha Sharma,PUNE,06-05-2023
+CUST0002,Vikram Singh,Chennai,30-10-2023
+CUST0003,Priya Sharma,Delhi,22-04-2023
+CUST0004,Sanjay Gupta,Chennai,15-10-2023
+CUST0005,Kavya Iyer,chennai,18-08-2023
+CUST0006,Suresh Sharma,Hyderabad,24-12-2023
+CUST0007,Ravi Rao,delhi,21-04-2023
+CUST0008,Sneha Singh,Bombay,19-02-2023
+CUST0009,Pooja Gupta,MUMBAI,18-02-2024
+CUST0010,Manoj Reddy,Bangalore,13-05-2024
+CUST0011,Arjun Reddy,DELHI,29-02-2024
+CUST0012,Sunita Desai,pune,27-12-2023
+CUST0013,Priya Patel,Bengaluru,10-02-2023
+CUST0014,Sneha Iyer,CHENNAI,21-08-2023
+CUST0015,Pooja Kumar,PUNE,01-07-2023
+CUST0016,Suresh Singh,chennai,01-10-2023
+CUST0017,Divya Kumar, Pune,14-07-2023
+CUST0018,Kavya Patel,MUMBAI,07-03-2024
+CUST0019,Divya Sharma,Bengaluru,25-07-2023
+CUST0020,Arjun Patel,MUMBAI,19-04-2023
+CUST0021,Deepa Iyer, Pune,15-03-2023
+CUST0022,Vikram Patel,MUMBAI,18-01-2024
+CUST0023,Nisha Gupta,hyderabad,05-07-2023
+CUST0024,Vikram Reddy, Chennai ,16-02-2023
+CUST0025,Sneha Kumar,bengaluru,23-03-2023
+CUST0026,Nisha Gupta,Pune,17-07-2023
+CUST0027,Sunita Nair,DELHI,12-05-2024
+CUST0028,Rahul Singh,HYDERABAD,29-03-2024
+CUST0029,Suresh Desai,Hyderabad,31-05-2023
+CUST0030,Anita Nair,Delhi,03-05-2024
+CUST0031,Suresh Reddy,pune,17-09-2023
+CUST0032,Meena Reddy, Bangalore,12-04-2023
+CUST0033,Pooja Kumar,Chennai,03-11-2023
+CUST0034,Deepa Sharma,Mumbai,20-04-2024
+CUST0035,Meena Patel,Mumbai,04-05-2023
+CUST0036,Arjun Singh,HYDERABAD,06-09-2023
+CUST0037,Kavya Kumar,bangalore,04-12-2023
+CUST0038,Kavya Kumar,DELHI,28-09-2023
+CUST0039,Nisha Patel,HYDERABAD,22-01-2024
+CUST0040,Karthik Rao, Pune,10-12-2023
+CUST0041,Pooja Nair, Pune,03-03-2023
+CUST0042,Divya Singh,CHENNAI,11-01-2023
+CUST0043,Kavya Patel,HYDERABAD,23-04-2023
+CUST0044,Arjun Sharma,bangalore,04-02-2023
+CUST0045,Ravi Singh, Bangalore,02-05-2023
+CUST0046,Deepa Patel,mumbai,06-01-2024
+CUST0047,Rohit Nair,Hyderabad,06-02-2024
+CUST0048,Nisha Patel,Delhi,19-02-2023
+CUST0049,Nisha Desai, Pune,30-07-2023
+CUST0050,Priya Singh,Delhi,26-07-2023
+CUST0051,Ravi Singh,pune,09-04-2023
+CUST0052,Kavya Nair,chennai,05-08-2023
+CUST0053,Suresh Nair,chennai,23-03-2024
+CUST0054,Manoj Reddy,Bangalore,26-01-2023
+CUST0055,Kavya Sharma,Pune,19-04-2024
+CUST0056,Anita Iyer, Chennai ,04-09-2023
+CUST0057,Ajay Sharma,chennai,14-07-2023
+CUST0058,Ajay Rao,BANGALORE,27-05-2023
+CUST0059,Kavya Nair,delhi,08-04-2023
+CUST0060,Karthik Sharma,Mumbai,18-01-2024
+CUST0061,Priya Sharma,Bombay,15-09-2023
+CUST0062,Anita Sharma,HYDERABAD,11-02-2023
+CUST0063,Arjun Gupta,Chennai,12-12-2023
+CUST0064,Ajay Singh,chennai,24-10-2023
+CUST0065,Priya Gupta,Hyderabad,03-08-2023
+CUST0066,Rohit Gupta,PUNE,23-04-2024
+CUST0067,Karthik Desai,mumbai,16-05-2023
+CUST0068,Vikram Rao,New Delhi,11-06-2023
+CUST0069,Rahul Nair, Bangalore,16-10-2023
+CUST0070,Arjun Reddy,bangalore,17-09-2023
+CUST0071,Vikram Desai,Mumbai,26-03-2024
+CUST0072,Pooja Rao,chennai,13-08-2023
+CUST0073,Meena Gupta,HYDERABAD,28-09-2023
+CUST0074,Kavya Rao,bengaluru,23-02-2023
+CUST0075,Suresh Singh,Chennai,16-01-2024
+CUST0076,Vikram Rao,hyderabad,06-11-2023
+CUST0077,Ravi Patel,CHENNAI,16-09-2023
+CUST0078,Suresh Sharma,Delhi,21-11-2023
+CUST0079,Suresh Sharma,Delhi,20-06-2023
+CUST0080,Suresh Kumar, Chennai ,10-10-2023
+CUST0081,Nisha Reddy,Pune,27-02-2023
+CUST0082,Vikram Reddy,Bangalore,03-03-2024
+CUST0083,Rohit Reddy,mumbai,09-08-2023
+CUST0084,Priya Rao,CHENNAI,05-04-2024
+CUST0085,Pooja Patel,bengaluru,08-05-2023
+CUST0086,Sneha Desai, Pune,13-05-2024
+CUST0087,Vikram Patel,Hyderabad,14-05-2024
+CUST0088,Nisha Sharma,chennai,13-01-2024
+CUST0089,Nisha Patel,MUMBAI,23-03-2023
+CUST0090,Sneha Iyer,Pune,15-03-2024
+CUST0091,Divya Patel,New Delhi,29-06-2023
+CUST0092,Divya Patel,Mumbai,04-12-2023
+CUST0093,Ajay Desai,CHENNAI,18-03-2024
+CUST0094,Suresh Desai,bengaluru,18-09-2023
+CUST0095,Kavya Desai,Delhi,01-03-2023
+CUST0096,Anita Gupta,MUMBAI,20-01-2023
+CUST0097,Sunita Iyer,Bengaluru,09-01-2024
+CUST0098,Nisha Gupta,Mumbai,17-07-2023
+CUST0099,Karthik Rao,Hyderabad,29-12-2023
+CUST0100,Rahul Reddy,delhi,06-07-2023
+CUST0101,Arjun Desai,DELHI,06-12-2023
+CUST0102,Meena Reddy,Bengaluru,08-12-2023
+CUST0103,Ravi Iyer,DELHI,11-10-2023
+CUST0104,Karthik Iyer, Chennai ,13-12-2023
+CUST0105,Anita Gupta,PUNE,27-07-2023
+CUST0106,Rahul Rao,hyderabad,18-04-2023
+CUST0107,Rohit Gupta,DELHI,27-08-2023
+CUST0108,Manoj Patel,New Delhi,11-02-2024
+CUST0109,Anita Singh,PUNE,21-09-2023
+CUST0110,Sunita Desai,Pune,24-02-2024
+CUST0111,Meena Patel,chennai,17-03-2023
+CUST0112,Priya Patel,BANGALORE,09-11-2023
+CUST0113,Manoj Iyer,bengaluru,22-10-2023
+CUST0114,Ajay Nair, Chennai ,05-05-2023
+CUST0115,Rahul Singh, Chennai ,23-04-2023
+CUST0116,Sanjay Nair,Chennai,13-10-2023
+CUST0117,Sneha Nair,chennai,15-02-2024
+CUST0118,Sanjay Reddy,DELHI,01-05-2024
+CUST0119,Sunita Reddy,New Delhi,01-03-2024
+CUST0120,Manoj Kumar,HYDERABAD,17-03-2024
+CUST0121,Manoj Rao,delhi,06-03-2024
+CUST0122,Suresh Reddy, Pune,17-11-2023
+CUST0123,Suresh Nair,Chennai,01-01-2024
+CUST0124,Divya Rao,MUMBAI,13-06-2023
+CUST0125,Arjun Kumar,Hyderabad,29-04-2023
+CUST0126,Vikram Patel,Delhi,01-08-2023
+CUST0127,Ravi Reddy,New Delhi,01-08-2023
+CUST0128,Karthik Iyer,BANGALORE,08-04-2024
+CUST0129,Rahul Gupta,hyderabad,02-09-2023
+CUST0130,Pooja Rao,BANGALORE,12-03-2024
+CUST0131,Kavya Reddy,delhi,07-09-2023
+CUST0132,Suresh Iyer, Chennai ,15-01-2023
+CUST0133,Ravi Iyer,delhi,06-03-2024
+CUST0134,Vikram Gupta,Delhi,09-04-2024
+CUST0135,Rohit Gupta,Delhi,12-02-2023
+CUST0136,Nisha Kumar, Pune,04-04-2023
+CUST0137,Suresh Iyer,Bengaluru,19-04-2023
+CUST0138,Ravi Desai,New Delhi,23-05-2023
+CUST0139,Suresh Singh,New Delhi,10-01-2023
+CUST0140,Kavya Sharma,PUNE,25-04-2023
+CUST0141,Arjun Sharma,Pune,01-05-2024
+CUST0142,Karthik Sharma,chennai,03-05-2023
+CUST0143,Deepa Singh,chennai,27-08-2023
+CUST0144,Suresh Desai,pune,07-11-2023
+CUST0145,Sneha Kumar,hyderabad,25-02-2023
+CUST0146,Rahul Rao,HYDERABAD,13-12-2023
+CUST0147,Ajay Patel,Delhi,31-10-2023
+CUST0148,Divya Singh,PUNE,11-03-2024
+CUST0149,Sunita Singh,Pune,27-06-2023
+CUST0150,Nisha Desai,Hyderabad,17-09-2023
+CUST0151,Ravi Sharma, Pune,26-02-2024
+CUST0152,Sneha Iyer,DELHI,22-11-2023
+CUST0153,Vikram Iyer,delhi,11-01-2024
+CUST0154,Suresh Gupta,HYDERABAD,01-02-2024
+CUST0155,Manoj Iyer,DELHI,15-06-2023
+CUST0156,Arjun Rao, Chennai ,05-05-2023
+CUST0157,Rohit Gupta,New Delhi,22-06-2023
+CUST0158,Deepa Desai,bangalore,07-09-2023
+CUST0159,Pooja Rao,CHENNAI,24-05-2023
+CUST0160,Suresh Reddy,Hyderabad,22-09-2023
+CUST0161,Arjun Patel, Chennai ,08-09-2023
+CUST0162,Divya Nair,HYDERABAD,31-12-2023
+CUST0163,Manoj Sharma,Delhi,31-05-2023
+CUST0164,Ajay Patel,CHENNAI,06-12-2023
+CUST0165,Pooja Nair,HYDERABAD,29-09-2023
+CUST0166,Nisha Reddy,MUMBAI,30-06-2023
+CUST0167,Manoj Rao,PUNE,09-05-2023
+CUST0168,Sneha Patel,CHENNAI,03-03-2023
+CUST0169,Kavya Kumar,pune,21-04-2023
+CUST0170,Deepa Rao,PUNE,21-02-2023
+CUST0171,Meena Patel,CHENNAI,02-04-2023
+CUST0172,Rahul Reddy,mumbai,21-05-2023
+CUST0173,Priya Reddy,Bengaluru,24-12-2023
+CUST0174,Deepa Singh,Chennai,21-10-2023
+CUST0175,Deepa Nair,Bombay,24-06-2023
+CUST0176,Priya Rao, Chennai ,28-02-2023
+CUST0177,Ajay Nair,Bangalore,23-10-2023
+CUST0178,Priya Kumar,pune,20-02-2024
+CUST0179,Meena Singh,Hyderabad,02-03-2023
+CUST0180,Nisha Gupta,HYDERABAD,09-02-2024
+CUST0181,Divya Reddy,hyderabad,19-08-2023
+CUST0182,Meena Gupta,New Delhi,06-06-2023
+CUST0183,Sunita Sharma,HYDERABAD,06-05-2024
+CUST0184,Sneha Patel,pune,16-05-2023
+CUST0185,Arjun Kumar,pune,30-03-2023
+CUST0186,Arjun Kumar,Hyderabad,29-07-2023
+CUST0187,Sunita Nair,DELHI,17-01-2023
+CUST0188,Meena Rao, Chennai ,06-02-2023
+CUST0189,Divya Rao,pune,06-08-2023
+CUST0190,Kavya Patel,bengaluru,18-03-2023
+CUST0191,Vikram Singh,Mumbai,26-03-2023
+CUST0192,Sunita Gupta,MUMBAI,13-08-2023
+CUST0193,Manoj Rao,bengaluru,26-07-2023
+CUST0194,Sanjay Reddy,Bombay,13-08-2023
+CUST0195,Sunita Sharma,BANGALORE,12-01-2024
+CUST0196,Sunita Rao,Mumbai,16-02-2023
+CUST0197,Rohit Gupta,Chennai,27-01-2024
+CUST0198,Suresh Gupta,Pune,26-01-2024
+CUST0199,Deepa Reddy, Chennai ,14-04-2024
+CUST0200,Anita Gupta,Bombay,22-11-2023
+CUST0201,Arjun Nair,DELHI,29-07-2023
+CUST0202,Ravi Singh,mumbai,18-06-2023
+CUST0203,Deepa Rao,New Delhi,21-02-2024
+CUST0204,Priya Nair,Hyderabad,11-06-2023
+CUST0205,Ravi Singh,Bombay,18-03-2024
+CUST0206,Rahul Reddy,hyderabad,31-07-2023
+CUST0207,Karthik Reddy,Bengaluru,15-11-2023
+CUST0208,Manoj Sharma,delhi,17-05-2023
+CUST0209,Vikram Rao,hyderabad,26-03-2024
+CUST0210,Deepa Singh,Pune,13-05-2024
+CUST0211,Sunita Patel,pune,09-06-2023
+CUST0212,Rahul Reddy,hyderabad,17-02-2023
+CUST0213,Sneha Nair,Chennai,28-11-2023
+CUST0214,Deepa Rao,CHENNAI,01-08-2023
+CUST0215,Deepa Patel,New Delhi,10-10-2023
+CUST0216,Ajay Patel,chennai,18-03-2024
+CUST0217,Suresh Iyer,Bengaluru,23-04-2024
+CUST0218,Suresh Sharma,hyderabad,07-01-2024
+CUST0219,Rohit Gupta,Bombay,19-03-2024
+CUST0220,Manoj Reddy, Chennai ,26-06-2023
+CUST0221,Kavya Reddy,Bombay,22-08-2023
+CUST0222,Karthik Patel,Bombay,30-04-2023
+CUST0223,Priya Desai,New Delhi,28-12-2023
+CUST0224,Ajay Kumar,New Delhi,08-05-2024
+CUST0225,Vikram Reddy, Bangalore,19-06-2023
+CUST0226,Manoj Singh, Bangalore,11-04-2024
+CUST0227,Rahul Kumar,New Delhi,21-03-2024
+CUST0228,Vikram Singh, Pune,05-02-2024
+CUST0229,Ravi Gupta,Bombay,29-11-2023
+CUST0230,Ravi Reddy,BANGALORE,03-05-2024
+CUST0231,Deepa Reddy,Mumbai,13-11-2023
+CUST0232,Divya Rao,bangalore,18-01-2024
+CUST0233,Nisha Singh,bengaluru,27-12-2023
+CUST0234,Manoj Kumar,bengaluru,03-06-2023
+CUST0235,Priya Desai,Bangalore,31-05-2023
+CUST0236,Pooja Iyer,mumbai,06-05-2023
+CUST0237,Nisha Gupta,HYDERABAD,10-02-2024
+CUST0238,Anita Kumar,Chennai,09-11-2023
+CUST0239,Sunita Patel,New Delhi,12-04-2024
+CUST0240,Vikram Patel,hyderabad,23-11-2023
+CUST0241,Manoj Rao,Mumbai,05-04-2024
+CUST0242,Meena Reddy,delhi,07-02-2023
+CUST0243,Pooja Gupta,DELHI,24-11-2023
+CUST0244,Suresh Nair,DELHI,12-04-2023
+CUST0245,Deepa Singh,delhi,15-07-2023
+CUST0246,Pooja Gupta,hyderabad,25-12-2023
+CUST0247,Rahul Iyer,MUMBAI,05-01-2023
+CUST0248,Priya Gupta,HYDERABAD,12-09-2023
+CUST0249,Divya Gupta,MUMBAI,23-04-2023
+CUST0250,Karthik Gupta,PUNE,14-12-2023
+CUST0251,Vikram Singh,Pune,08-06-2023
+CUST0252,Priya Gupta,DELHI,10-01-2024
+CUST0253,Arjun Rao,CHENNAI,18-01-2024
+CUST0254,Anita Patel,delhi,07-02-2024
+CUST0255,Pooja Reddy,HYDERABAD,12-04-2024
+CUST0256,Anita Rao,Bombay,10-05-2024
+CUST0257,Ravi Singh,Bombay,08-05-2024
+CUST0258,Vikram Patel,bengaluru,06-01-2024
+CUST0259,Ajay Reddy,PUNE,16-02-2023
+CUST0260,Rahul Rao,Delhi,21-08-2023
+CUST0261,Suresh Gupta,Bombay,26-02-2024
+CUST0262,Pooja Singh,pune,30-08-2023
+CUST0263,Sunita Reddy,Bengaluru,13-04-2024
+CUST0264,Divya Singh,HYDERABAD,26-02-2024
+CUST0265,Meena Iyer,Delhi,13-03-2023
+CUST0266,Priya Rao,BANGALORE,01-03-2023
+CUST0267,Divya Reddy,bangalore,18-07-2023
+CUST0268,Pooja Reddy,New Delhi,28-10-2023
+CUST0269,Vikram Iyer,Pune,02-03-2024
+CUST0270,Sunita Iyer,DELHI,17-01-2023
+CUST0271,Pooja Patel, Pune,16-08-2023
+CUST0272,Pooja Singh,CHENNAI,06-10-2023
+CUST0273,Pooja Sharma, Pune,22-05-2023
+CUST0274,Sneha Nair,Chennai,06-12-2023
+CUST0275,Sunita Sharma,Chennai,07-02-2024
+CUST0276,Divya Kumar,mumbai,05-02-2023
+CUST0277,Karthik Gupta,Hyderabad,21-02-2024
+CUST0278,Ravi Kumar,Chennai,22-05-2023
+CUST0279,Vikram Reddy,CHENNAI,13-02-2024
+CUST0280,Sneha Sharma,chennai,08-01-2023
+CUST0281,Divya Gupta,MUMBAI,09-01-2023
+CUST0282,Suresh Sharma,chennai,15-01-2024
+CUST0283,Sanjay Singh,Delhi,01-09-2023
+CUST0284,Pooja Reddy,Delhi,20-08-2023
+CUST0285,Divya Gupta,Hyderabad,08-01-2024
+CUST0286,Sanjay Rao, Pune,26-11-2023
+CUST0287,Priya Nair,BANGALORE,07-08-2023
+CUST0288,Sneha Nair, Pune,07-02-2023
+CUST0289,Ravi Gupta,bangalore,03-02-2023
+CUST0290,Suresh Gupta,CHENNAI,15-07-2023
+CUST0291,Sanjay Rao,hyderabad,16-09-2023
+CUST0292,Nisha Singh,HYDERABAD,28-02-2023
+CUST0293,Kavya Patel, Pune,20-08-2023
+CUST0294,Nisha Desai, Chennai ,24-07-2023
+CUST0295,Sneha Desai,New Delhi,10-06-2023
+CUST0296,Suresh Desai,pune,18-12-2023
+CUST0297,Arjun Singh,Delhi,17-02-2023
+CUST0298,Sneha Desai,delhi,12-10-2023
+CUST0299,Rohit Reddy, Bangalore,18-06-2023
+CUST0300,Sneha Iyer,PUNE,23-03-2024
